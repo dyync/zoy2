@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+redis
+huggingface_hub
+psutil
+tqdm
+torch
+diffusers==0.32.2
+transformers==4.49.0
+tokenizer
+datasets
+accelerate
+safetensors
+gitpython
+pynvml
